@@ -204,7 +204,7 @@
         "name": "Temporada 1",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1791593384940_s1.json",
         "hasAdOverride": false,
-        "episodesCount": 35
+        "episodesCount": 36
       }
     ],
     "isPremium": false,
@@ -245,7 +245,7 @@
         "name": "Temporada 1",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1789770803141_s1.json",
         "hasAdOverride": false,
-        "episodesCount": 50
+        "episodesCount": 51
       }
     ],
     "isPremium": false,
@@ -256,7 +256,7 @@
     "id": "lejos_de_ti_t2",
     "title": "Lejos de ti T2",
     "category": "Recién agregadas",
-    "ribbon": "GRAN ESTRENO",
+    "ribbon": "FINALIZADO",
     "defaultSeason": 1,
     "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/lejosdeti2.webp",
     "targetUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/chapters/1/lejos_de_ti_t2_s1.json?v=hls2",
@@ -271,8 +271,7 @@
         "seasonNumber": 2,
         "name": "Temporada 2",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/lejos_de_ti_t2_s2.json",
-        "hasAdOverride": false,
-        "episodesCount": 91
+        "hasAdOverride": false
       }
     ],
     "isPremium": false,
