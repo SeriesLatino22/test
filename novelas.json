@@ -1,5 +1,25 @@
 [
   {
+    "id": "novela-1796252901457",
+    "title": "Leyla",
+    "category": "Recién agregadas",
+    "ribbon": "GRAN ESTRENO",
+    "defaultSeason": 1,
+    "posterUrl": "https://jsonoline-2ao.pages.dev/cdn/posters/1/1796252868961_images.webp",
+    "targetUrl": "hhh",
+    "seasons": [
+      {
+        "seasonNumber": 1,
+        "name": "Temporada 1",
+        "jsonUrl": "hhh",
+        "hasAdOverride": false
+      }
+    ],
+    "isPremium": false,
+    "hasAd": false,
+    "localPoster": "/posters/1796252868961_images.webp"
+  },
+  {
     "id": "el_senor_de_los_cielos_t10",
     "title": "El Señor de los Cielos",
     "category": "Narco Novelas",
@@ -105,7 +125,7 @@
         "name": "Temporada 4",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/sin_senos_si_hay_paraiso_t1_s4.json",
         "hasAdOverride": false,
-        "episodesCount": 9
+        "episodesCount": 10
       }
     ],
     "isPremium": true,
@@ -182,7 +202,7 @@
         "name": "Temporada 1",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1794367158719_s1.json",
         "hasAdOverride": false,
-        "episodesCount": 14,
+        "episodesCount": 15,
         "sourceUrl": "lio"
       }
     ],
@@ -204,7 +224,7 @@
         "name": "Temporada 1",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1791593384940_s1.json",
         "hasAdOverride": false,
-        "episodesCount": 36
+        "episodesCount": 37
       }
     ],
     "isPremium": false,
@@ -245,7 +265,7 @@
         "name": "Temporada 1",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1789770803141_s1.json",
         "hasAdOverride": false,
-        "episodesCount": 51
+        "episodesCount": 52
       }
     ],
     "isPremium": false,
