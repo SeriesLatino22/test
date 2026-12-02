@@ -1,25 +1,5 @@
 [
   {
-    "id": "novela-1796252901457",
-    "title": "Leyla",
-    "category": "Recién agregadas",
-    "ribbon": "GRAN ESTRENO",
-    "defaultSeason": 1,
-    "posterUrl": "https://jsonoline-2ao.pages.dev/cdn/posters/1/1796252868961_images.webp",
-    "targetUrl": "hhh",
-    "seasons": [
-      {
-        "seasonNumber": 1,
-        "name": "Temporada 1",
-        "jsonUrl": "hhh",
-        "hasAdOverride": false
-      }
-    ],
-    "isPremium": false,
-    "hasAd": false,
-    "localPoster": "/posters/1796252868961_images.webp"
-  },
-  {
     "id": "el_senor_de_los_cielos_t10",
     "title": "El Señor de los Cielos",
     "category": "Narco Novelas",
@@ -187,6 +167,26 @@
     "isPremium": false,
     "hasAd": false,
     "localPoster": "/posters/betty.webp"
+  },
+  {
+    "id": "novela-1796252901457",
+    "title": "Leyla",
+    "category": "Recién agregadas",
+    "ribbon": "GRAN ESTRENO",
+    "defaultSeason": 1,
+    "posterUrl": "https://jsonoline-2ao.pages.dev/cdn/posters/1/1796252868961_images.webp",
+    "targetUrl": "hhh",
+    "seasons": [
+      {
+        "seasonNumber": 1,
+        "name": "Temporada 1",
+        "jsonUrl": "hhh",
+        "hasAdOverride": false
+      }
+    ],
+    "isPremium": false,
+    "hasAd": false,
+    "localPoster": "/posters/1796252868961_images.webp"
   },
   {
     "id": "novela-1794367158719",
