@@ -182,7 +182,7 @@
         "name": "Temporada 1",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1796252901457_s1.json",
         "hasAdOverride": false,
-        "episodesCount": 1,
+        "episodesCount": 2,
         "sourceUrl": "hhh"
       }
     ],
@@ -204,7 +204,7 @@
         "name": "Temporada 1",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1794367158719_s1.json",
         "hasAdOverride": false,
-        "episodesCount": 15,
+        "episodesCount": 16,
         "sourceUrl": "lio"
       }
     ],
@@ -226,7 +226,7 @@
         "name": "Temporada 1",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1791593384940_s1.json",
         "hasAdOverride": false,
-        "episodesCount": 37
+        "episodesCount": 38
       }
     ],
     "isPremium": false,
@@ -267,7 +267,7 @@
         "name": "Temporada 1",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1789770803141_s1.json",
         "hasAdOverride": false,
-        "episodesCount": 52
+        "episodesCount": 53
       }
     ],
     "isPremium": false,
