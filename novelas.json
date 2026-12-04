@@ -105,7 +105,7 @@
         "name": "Temporada 4",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/sin_senos_si_hay_paraiso_t1_s4.json",
         "hasAdOverride": false,
-        "episodesCount": 10
+        "episodesCount": 11
       }
     ],
     "isPremium": true,
@@ -182,7 +182,7 @@
         "name": "Temporada 1",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1796252901457_s1.json",
         "hasAdOverride": false,
-        "episodesCount": 2,
+        "episodesCount": 3,
         "sourceUrl": "hhh"
       }
     ],
@@ -204,7 +204,7 @@
         "name": "Temporada 1",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1794367158719_s1.json",
         "hasAdOverride": false,
-        "episodesCount": 16,
+        "episodesCount": 17,
         "sourceUrl": "lio"
       }
     ],
@@ -226,7 +226,7 @@
         "name": "Temporada 1",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1791593384940_s1.json",
         "hasAdOverride": false,
-        "episodesCount": 38
+        "episodesCount": 39
       }
     ],
     "isPremium": false,
@@ -267,7 +267,7 @@
         "name": "Temporada 1",
         "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1789770803141_s1.json",
         "hasAdOverride": false,
-        "episodesCount": 53
+        "episodesCount": 54
       }
     ],
     "isPremium": false,
