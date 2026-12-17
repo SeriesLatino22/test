@@ -1,0 +1,36 @@
+{
+  "titulo": "Cruzando destinos: Marruecos en el corazón",
+  "source_url": "kk",
+  "capitulos": [
+    {
+      "numero": "Capítulo 1",
+      "urlOkru": "https://jsonoline-2ao.pages.dev/cdn/playlists/4/ed28c223d73a3025e8c330205be3f497.m3u8",
+      "rumbleUrl": "https://rumble.com/v7k2ziy-cruza-1.html",
+      "titulo": ""
+    },
+    {
+      "numero": "Capítulo 2",
+      "urlOkru": "https://jsonoline-2ao.pages.dev/cdn/playlists/4/13f8499b8e9ee06423f3ed9e62c4e5de.m3u8",
+      "rumbleUrl": "https://rumble.com/v7k2zj6-cruza-2.html",
+      "titulo": ""
+    },
+    {
+      "numero": "Capítulo 3",
+      "urlOkru": "https://jsonoline-2ao.pages.dev/cdn/playlists/4/cd9b458b0d87eda6afde56bf5333ec36.m3u8",
+      "rumbleUrl": "https://rumble.com/v7k2zru-cruza-3.html",
+      "titulo": ""
+    },
+    {
+      "numero": "Capítulo 4",
+      "urlOkru": "https://jsonoline-2ao.pages.dev/cdn/playlists/4/4473987514b57d8adcfcda893d08a5bc.m3u8",
+      "rumbleUrl": "https://rumble.com/v7k2zsq-cruza-4.html",
+      "titulo": ""
+    },
+    {
+      "numero": "Capítulo 5",
+      "urlOkru": "https://jsonoline-2ao.pages.dev/cdn/playlists/4/e54213f9b955400cea7a228fc84446b6.m3u8",
+      "rumbleUrl": "https://rumble.com/v7k2zui-cruce-5.html",
+      "titulo": ""
+    }
+  ]
+}

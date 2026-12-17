@@ -119,13 +119,15 @@
     "ribbon": "GRAN ESTRENO",
     "defaultSeason": 1,
     "posterUrl": "https://jsonoline-2ao.pages.dev/cdn/posters/1/1797527401487_cruzando_destinos_marruecos_en_el_corazon.webp",
-    "targetUrl": "kk",
+    "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1797527411519_s1.json",
     "seasons": [
       {
         "seasonNumber": 1,
         "name": "Temporada 1",
-        "jsonUrl": "kk",
-        "hasAdOverride": false
+        "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1797527411519_s1.json",
+        "hasAdOverride": false,
+        "episodesCount": 5,
+        "sourceUrl": "kk"
       }
     ],
     "isPremium": false,
