@@ -19800,7 +19800,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/accidente.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/accidente.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/accidente_s1.json",
     "seasons": [
       {
@@ -19815,7 +19815,7 @@
     "episodesCount": 10,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/accidente.jpg"
+    "localPoster": "/posters/accidente.webp"
   },
   {
     "id": "ahora_que_no_estas",
@@ -19823,7 +19823,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/ahora_que_no_estas.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/ahora_que_no_estas.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/ahora_que_no_estas_s1.json",
     "seasons": [
       {
@@ -19838,7 +19838,7 @@
     "episodesCount": 7,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/ahora_que_no_estas.jpg"
+    "localPoster": "/posters/ahora_que_no_estas.webp"
   },
   {
     "id": "amor_de_barrio",
@@ -19846,7 +19846,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/amor_de_barrio.png",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/amor_de_barrio.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/amor_de_barrio_s1.json",
     "seasons": [
       {
@@ -19861,7 +19861,7 @@
     "episodesCount": 107,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/amor_de_barrio.png"
+    "localPoster": "/posters/amor_de_barrio.webp"
   },
   {
     "id": "amor_de_oficina",
@@ -19869,7 +19869,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/amor_de_oficina.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/amor_de_oficina.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/amor_de_oficina_s1.json",
     "seasons": [
       {
@@ -19884,7 +19884,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/amor_de_oficina.jpg"
+    "localPoster": "/posters/amor_de_oficina.webp"
   },
   {
     "id": "amor_dividido",
@@ -19892,7 +19892,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/amor_dividido.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/amor_dividido.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/amor_dividido_s1.json",
     "seasons": [
       {
@@ -19907,7 +19907,7 @@
     "episodesCount": 69,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/amor_dividido.jpg"
+    "localPoster": "/posters/amor_dividido.webp"
   },
   {
     "id": "bodas_s_a",
@@ -19915,7 +19915,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/bodas_s_a.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/bodas_s_a.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/bodas_s_a_s1.json",
     "seasons": [
       {
@@ -19930,7 +19930,7 @@
     "episodesCount": 10,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/bodas_s_a.jpg"
+    "localPoster": "/posters/bodas_s_a.webp"
   },
   {
     "id": "cachito_de_cielo",
@@ -19938,7 +19938,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/cachito_de_cielo.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/cachito_de_cielo.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/cachito_de_cielo_s1.json",
     "seasons": [
       {
@@ -19953,7 +19953,7 @@
     "episodesCount": 110,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/cachito_de_cielo.jpg"
+    "localPoster": "/posters/cachito_de_cielo.webp"
   },
   {
     "id": "cada_ano_que_pase_contigo",
@@ -19961,7 +19961,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/cada_ano_que_pase_contigo.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/cada_ano_que_pase_contigo.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/cada_ano_que_pase_contigo_s1.json",
     "seasons": [
       {
@@ -19976,7 +19976,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/cada_ano_que_pase_contigo.jpg"
+    "localPoster": "/posters/cada_ano_que_pase_contigo.webp"
   },
   {
     "id": "camino_a_arcadia",
@@ -19984,7 +19984,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/camino_a_arcadia.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/camino_a_arcadia.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/camino_a_arcadia_s1.json",
     "seasons": [
       {
@@ -19999,7 +19999,7 @@
     "episodesCount": 6,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/camino_a_arcadia.jpg"
+    "localPoster": "/posters/camino_a_arcadia.webp"
   },
   {
     "id": "capitulos_2021",
@@ -20007,7 +20007,7 @@
     "category": "Recién agregadas",
     "ribbon": "NINGUNA",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/capitulos_2021.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/capitulos_2021.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/capitulos_2021_s1.json",
     "seasons": [
       {
@@ -20019,7 +20019,7 @@
     ],
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/capitulos_2021.jpg"
+    "localPoster": "/posters/capitulos_2021.webp"
   },
   {
     "id": "casados_con_hijos_2024",
@@ -20027,7 +20027,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/casados_con_hijos_2024.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/casados_con_hijos_2024.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/casados_con_hijos_2024_s1.json",
     "seasons": [
       {
@@ -20042,7 +20042,7 @@
     "episodesCount": 10,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/casados_con_hijos_2024.jpg"
+    "localPoster": "/posters/casados_con_hijos_2024.webp"
   },
   {
     "id": "catalina_la_grande",
@@ -20050,7 +20050,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/catalina_la_grande.jpeg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/catalina_la_grande.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/catalina_la_grande_s1.json",
     "seasons": [
       {
@@ -20065,7 +20065,7 @@
     "episodesCount": 11,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/catalina_la_grande.jpeg"
+    "localPoster": "/posters/catalina_la_grande.webp"
   },
   {
     "id": "celda_211",
@@ -20073,7 +20073,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/celda_211.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/celda_211.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/celda_211_s1.json",
     "seasons": [
       {
@@ -20088,7 +20088,7 @@
     "episodesCount": 6,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/celda_211.jpg"
+    "localPoster": "/posters/celda_211.webp"
   },
   {
     "id": "colision",
@@ -20096,7 +20096,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/colision.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/colision.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/colision_s1.json",
     "seasons": [
       {
@@ -20111,7 +20111,7 @@
     "episodesCount": 14,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/colision.jpg"
+    "localPoster": "/posters/colision.webp"
   },
   {
     "id": "como_agua_para_chocolate",
@@ -20119,7 +20119,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/como_agua_para_chocolate.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/como_agua_para_chocolate.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/como_agua_para_chocolate_s1.json",
     "seasons": [
       {
@@ -20134,7 +20134,7 @@
     "episodesCount": 6,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/como_agua_para_chocolate.jpg"
+    "localPoster": "/posters/como_agua_para_chocolate.webp"
   },
   {
     "id": "como_dice_el_dicho_1",
@@ -20142,7 +20142,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/como_dice_el_dicho_1.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/como_dice_el_dicho_1.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/como_dice_el_dicho_1_s1.json",
     "seasons": [
       {
@@ -20157,7 +20157,7 @@
     "episodesCount": 62,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/como_dice_el_dicho_1.jpg"
+    "localPoster": "/posters/como_dice_el_dicho_1.webp"
   },
   {
     "id": "como_dice_el_dicho_nuevos_episodios",
@@ -20165,7 +20165,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/como_dice_el_dicho_nuevos_episodios.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/como_dice_el_dicho_nuevos_episodios.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/como_dice_el_dicho_nuevos_episodios_s1.json",
     "seasons": [
       {
@@ -20180,7 +20180,7 @@
     "episodesCount": 79,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/como_dice_el_dicho_nuevos_episodios.jpg"
+    "localPoster": "/posters/como_dice_el_dicho_nuevos_episodios.webp"
   },
   {
     "id": "consuelo",
@@ -20188,7 +20188,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/consuelo.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/consuelo.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/consuelo_s1.json",
     "seasons": [
       {
@@ -20203,7 +20203,7 @@
     "episodesCount": 11,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/consuelo.jpg"
+    "localPoster": "/posters/consuelo.webp"
   },
   {
     "id": "coyotl_heroe_y_bestia",
@@ -20211,7 +20211,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/coyotl_heroe_y_bestia.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/coyotl_heroe_y_bestia.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/coyotl_heroe_y_bestia_s1.json",
     "seasons": [
       {
@@ -20226,7 +20226,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/coyotl_heroe_y_bestia.jpg"
+    "localPoster": "/posters/coyotl_heroe_y_bestia.webp"
   },
   {
     "id": "de_brutas_nada_t1",
@@ -20234,7 +20234,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/de_brutas_nada_t1.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/de_brutas_nada_t1.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/de_brutas_nada_t1_s1.json",
     "seasons": [
       {
@@ -20249,7 +20249,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/de_brutas_nada_t1.jpg"
+    "localPoster": "/posters/de_brutas_nada_t1.webp"
   },
   {
     "id": "de_brutas_nada_t2",
@@ -20257,7 +20257,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/de_brutas_nada_t2.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/de_brutas_nada_t2.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/de_brutas_nada_t2_s1.json",
     "seasons": [
       {
@@ -20272,7 +20272,7 @@
     "episodesCount": 11,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/de_brutas_nada_t2.jpg"
+    "localPoster": "/posters/de_brutas_nada_t2.webp"
   },
   {
     "id": "delirio",
@@ -20280,7 +20280,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/delirio.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/delirio.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/delirio_s1.json",
     "seasons": [
       {
@@ -20295,7 +20295,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/delirio.jpg"
+    "localPoster": "/posters/delirio.webp"
   },
   {
     "id": "doctor_milagro",
@@ -20303,7 +20303,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/doctor_milagro.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/doctor_milagro.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/doctor_milagro_s1.json",
     "seasons": [
       {
@@ -20318,7 +20318,7 @@
     "episodesCount": 191,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/doctor_milagro.jpg"
+    "localPoster": "/posters/doctor_milagro.webp"
   },
   {
     "id": "el_amor_no_tiene_receta",
@@ -20326,7 +20326,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_amor_no_tiene_receta.png",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_amor_no_tiene_receta.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/el_amor_no_tiene_receta_s1.json",
     "seasons": [
       {
@@ -20341,7 +20341,7 @@
     "episodesCount": 96,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/el_amor_no_tiene_receta.png"
+    "localPoster": "/posters/el_amor_no_tiene_receta.webp"
   },
   {
     "id": "el_dentista",
@@ -20349,7 +20349,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_dentista.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_dentista.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/el_dentista_s1.json",
     "seasons": [
       {
@@ -20364,7 +20364,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/el_dentista.jpg"
+    "localPoster": "/posters/el_dentista.webp"
   },
   {
     "id": "el_gallo_de_oro",
@@ -20372,7 +20372,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_gallo_de_oro.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_gallo_de_oro.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/el_gallo_de_oro_s1.json",
     "seasons": [
       {
@@ -20387,7 +20387,7 @@
     "episodesCount": 10,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/el_gallo_de_oro.jpg"
+    "localPoster": "/posters/el_gallo_de_oro.webp"
   },
   {
     "id": "el_juicio",
@@ -20395,7 +20395,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_juicio.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_juicio.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/el_juicio_s1.json",
     "seasons": [
       {
@@ -20410,7 +20410,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/el_juicio.jpg"
+    "localPoster": "/posters/el_juicio.webp"
   },
   {
     "id": "el_mochaorejas",
@@ -20418,7 +20418,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_mochaorejas.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_mochaorejas.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/el_mochaorejas_s1.json",
     "seasons": [
       {
@@ -20433,7 +20433,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/el_mochaorejas.jpg"
+    "localPoster": "/posters/el_mochaorejas.webp"
   },
   {
     "id": "el_otro_padre",
@@ -20441,7 +20441,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_otro_padre.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_otro_padre.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/el_otro_padre_s1.json",
     "seasons": [
       {
@@ -20456,7 +20456,7 @@
     "episodesCount": 10,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/el_otro_padre.jpg"
+    "localPoster": "/posters/el_otro_padre.webp"
   },
   {
     "id": "el_precio_de_la_fama",
@@ -20464,7 +20464,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_precio_de_la_fama.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_precio_de_la_fama.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/el_precio_de_la_fama_s1.json",
     "seasons": [
       {
@@ -20479,7 +20479,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/el_precio_de_la_fama.jpg"
+    "localPoster": "/posters/el_precio_de_la_fama.webp"
   },
   {
     "id": "el_secreto_del_rio",
@@ -20487,7 +20487,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_secreto_del_rio.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_secreto_del_rio.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/el_secreto_del_rio_s1.json",
     "seasons": [
       {
@@ -20502,7 +20502,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/el_secreto_del_rio.jpg"
+    "localPoster": "/posters/el_secreto_del_rio.webp"
   },
   {
     "id": "el_ultimo_rey",
@@ -20510,7 +20510,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_ultimo_rey.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_ultimo_rey.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/el_ultimo_rey_s1.json",
     "seasons": [
       {
@@ -20525,7 +20525,7 @@
     "episodesCount": 3,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/el_ultimo_rey.jpg"
+    "localPoster": "/posters/el_ultimo_rey.webp"
   },
   {
     "id": "el_ultimo_rey_temporada_2",
@@ -20533,7 +20533,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_ultimo_rey_temporada_2.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/el_ultimo_rey_temporada_2.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/el_ultimo_rey_temporada_2_s1.json",
     "seasons": [
       {
@@ -20548,7 +20548,7 @@
     "episodesCount": 21,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/el_ultimo_rey_temporada_2.jpg"
+    "localPoster": "/posters/el_ultimo_rey_temporada_2.webp"
   },
   {
     "id": "elle",
@@ -20556,7 +20556,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/elle.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/elle.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/elle_s1.json",
     "seasons": [
       {
@@ -20571,7 +20571,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/elle.jpg"
+    "localPoster": "/posters/elle.webp"
   },
   {
     "id": "entre_padre_e_hijo",
@@ -20579,7 +20579,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/entre_padre_e_hijo.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/entre_padre_e_hijo.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/entre_padre_e_hijo_s1.json",
     "seasons": [
       {
@@ -20594,7 +20594,7 @@
     "episodesCount": 20,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/entre_padre_e_hijo.jpg"
+    "localPoster": "/posters/entre_padre_e_hijo.webp"
   },
   {
     "id": "entre_paredes",
@@ -20602,7 +20602,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/entre_paredes.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/entre_paredes.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/entre_paredes_s1.json",
     "seasons": [
       {
@@ -20617,7 +20617,7 @@
     "episodesCount": 10,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/entre_paredes.jpg"
+    "localPoster": "/posters/entre_paredes.webp"
   },
   {
     "id": "esta_libre",
@@ -20625,7 +20625,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/esta_libre.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/esta_libre.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/esta_libre_s1.json",
     "seasons": [
       {
@@ -20640,7 +20640,7 @@
     "episodesCount": 12,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/esta_libre.jpg"
+    "localPoster": "/posters/esta_libre.webp"
   },
   {
     "id": "griselda",
@@ -20648,7 +20648,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/griselda.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/griselda.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/griselda_s1.json",
     "seasons": [
       {
@@ -20663,7 +20663,7 @@
     "episodesCount": 6,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/griselda.jpg"
+    "localPoster": "/posters/griselda.webp"
   },
   {
     "id": "jaula_dorada",
@@ -20671,7 +20671,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/jaula_dorada.png",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/jaula_dorada.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/jaula_dorada_s1.json",
     "seasons": [
       {
@@ -20686,7 +20686,7 @@
     "episodesCount": 16,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/jaula_dorada.png"
+    "localPoster": "/posters/jaula_dorada.webp"
   },
   {
     "id": "jose_jose_el_principe_de_la_cancion",
@@ -20694,7 +20694,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/jose_jose_el_principe_de_la_cancion.png",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/jose_jose_el_principe_de_la_cancion.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/jose_jose_el_principe_de_la_cancion_s1.json",
     "seasons": [
       {
@@ -20709,7 +20709,7 @@
     "episodesCount": 20,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/jose_jose_el_principe_de_la_cancion.png"
+    "localPoster": "/posters/jose_jose_el_principe_de_la_cancion.webp"
   },
   {
     "id": "juan_gabriel_debo_puedo_y_quiero",
@@ -20717,7 +20717,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/juan_gabriel_debo_puedo_y_quiero.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/juan_gabriel_debo_puedo_y_quiero.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/juan_gabriel_debo_puedo_y_quiero_s1.json",
     "seasons": [
       {
@@ -20732,7 +20732,7 @@
     "episodesCount": 4,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/juan_gabriel_debo_puedo_y_quiero.jpg"
+    "localPoster": "/posters/juan_gabriel_debo_puedo_y_quiero.webp"
   },
   {
     "id": "juegos_interrumpidos",
@@ -20740,7 +20740,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/juegos_interrumpidos.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/juegos_interrumpidos.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/juegos_interrumpidos_s1.json",
     "seasons": [
       {
@@ -20755,7 +20755,7 @@
     "episodesCount": 10,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/juegos_interrumpidos.jpg"
+    "localPoster": "/posters/juegos_interrumpidos.webp"
   },
   {
     "id": "la_banda",
@@ -20763,7 +20763,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/la_banda.jpeg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/la_banda.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/la_banda_s1.json",
     "seasons": [
       {
@@ -20778,7 +20778,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/la_banda.jpeg"
+    "localPoster": "/posters/la_banda.webp"
   },
   {
     "id": "la_herencia",
@@ -20786,7 +20786,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/la_herencia.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/la_herencia.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/la_herencia_s1.json",
     "seasons": [
       {
@@ -20801,7 +20801,7 @@
     "episodesCount": 60,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/la_herencia.jpg"
+    "localPoster": "/posters/la_herencia.webp"
   },
   {
     "id": "la_hija_del_embajador",
@@ -20809,7 +20809,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/la_hija_del_embajador.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/la_hija_del_embajador.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/la_hija_del_embajador_s1.json",
     "seasons": [
       {
@@ -20824,7 +20824,7 @@
     "episodesCount": 172,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/la_hija_del_embajador.jpg"
+    "localPoster": "/posters/la_hija_del_embajador.webp"
   },
   {
     "id": "la_sustituta",
@@ -20832,7 +20832,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/la_sustituta.jpeg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/la_sustituta.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/la_sustituta_s1.json",
     "seasons": [
       {
@@ -20847,7 +20847,7 @@
     "episodesCount": 51,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/la_sustituta.jpeg"
+    "localPoster": "/posters/la_sustituta.webp"
   },
   {
     "id": "la_voragine",
@@ -20855,7 +20855,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/la_voragine.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/la_voragine.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/la_voragine_s1.json",
     "seasons": [
       {
@@ -20870,7 +20870,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/la_voragine.jpg"
+    "localPoster": "/posters/la_voragine.webp"
   },
   {
     "id": "lalola",
@@ -20878,7 +20878,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/lalola.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/lalola.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/lalola_s1.json",
     "seasons": [
       {
@@ -20893,7 +20893,7 @@
     "episodesCount": 9,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/lalola.jpg"
+    "localPoster": "/posters/lalola.webp"
   },
   {
     "id": "ligeramente_diva",
@@ -20901,7 +20901,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/ligeramente_diva.jpeg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/ligeramente_diva.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/ligeramente_diva_s1.json",
     "seasons": [
       {
@@ -20916,7 +20916,7 @@
     "episodesCount": 20,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/ligeramente_diva.jpeg"
+    "localPoster": "/posters/ligeramente_diva.webp"
   },
   {
     "id": "lo_que_callamos_las_mujeres",
@@ -20924,7 +20924,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/lo_que_callamos_las_mujeres.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/lo_que_callamos_las_mujeres.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/lo_que_callamos_las_mujeres_s1.json",
     "seasons": [
       {
@@ -20939,7 +20939,7 @@
     "episodesCount": 7,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/lo_que_callamos_las_mujeres.jpg"
+    "localPoster": "/posters/lo_que_callamos_las_mujeres.webp"
   },
   {
     "id": "los_dias_eran_asi",
@@ -20947,7 +20947,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/los_dias_eran_asi.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/los_dias_eran_asi.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/los_dias_eran_asi_s1.json",
     "seasons": [
       {
@@ -20962,7 +20962,7 @@
     "episodesCount": 80,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/los_dias_eran_asi.jpg"
+    "localPoster": "/posters/los_dias_eran_asi.webp"
   },
   {
     "id": "m_i_a",
@@ -20970,7 +20970,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/m_i_a.jpeg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/m_i_a.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/m_i_a_s1.json",
     "seasons": [
       {
@@ -20985,7 +20985,7 @@
     "episodesCount": 9,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/m_i_a.jpeg"
+    "localPoster": "/posters/m_i_a.webp"
   },
   {
     "id": "mal_de_amores",
@@ -20993,7 +20993,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/mal_de_amores.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/mal_de_amores.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/mal_de_amores_s1.json",
     "seasons": [
       {
@@ -21008,7 +21008,7 @@
     "episodesCount": 7,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/mal_de_amores.jpg"
+    "localPoster": "/posters/mal_de_amores.webp"
   },
   {
     "id": "maria_la_caprichosa",
@@ -21016,7 +21016,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/maria_la_caprichosa.jpeg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/maria_la_caprichosa.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/maria_la_caprichosa_s1.json",
     "seasons": [
       {
@@ -21031,7 +21031,7 @@
     "episodesCount": 64,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/maria_la_caprichosa.jpeg"
+    "localPoster": "/posters/maria_la_caprichosa.webp"
   },
   {
     "id": "me_robaste_el_corazon",
@@ -21039,7 +21039,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/me_robaste_el_corazon.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/me_robaste_el_corazon.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/me_robaste_el_corazon_s1.json",
     "seasons": [
       {
@@ -21054,7 +21054,7 @@
     "episodesCount": 128,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/me_robaste_el_corazon.jpg"
+    "localPoster": "/posters/me_robaste_el_corazon.webp"
   },
   {
     "id": "medusa",
@@ -21062,7 +21062,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/medusa.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/medusa.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/medusa_s1.json",
     "seasons": [
       {
@@ -21077,7 +21077,7 @@
     "episodesCount": 12,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/medusa.jpg"
+    "localPoster": "/posters/medusa.webp"
   },
   {
     "id": "mi_marido_tiene_familia",
@@ -21085,7 +21085,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/mi_marido_tiene_familia.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/mi_marido_tiene_familia.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/mi_marido_tiene_familia_s1.json",
     "seasons": [
       {
@@ -21100,7 +21100,7 @@
     "episodesCount": 116,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/mi_marido_tiene_familia.jpg"
+    "localPoster": "/posters/mi_marido_tiene_familia.webp"
   },
   {
     "id": "muero_por_marilu",
@@ -21108,7 +21108,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/muero_por_marilu.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/muero_por_marilu.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/muero_por_marilu_s1.json",
     "seasons": [
       {
@@ -21123,7 +21123,7 @@
     "episodesCount": 15,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/muero_por_marilu.jpg"
+    "localPoster": "/posters/muero_por_marilu.webp"
   },
   {
     "id": "mujer_de_nadie",
@@ -21131,7 +21131,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/mujer_de_nadie.png",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/mujer_de_nadie.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/mujer_de_nadie_s1.json",
     "seasons": [
       {
@@ -21146,7 +21146,7 @@
     "episodesCount": 44,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/mujer_de_nadie.png"
+    "localPoster": "/posters/mujer_de_nadie.webp"
   },
   {
     "id": "mas_vale_sola",
@@ -21154,7 +21154,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/mas_vale_sola.png",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/mas_vale_sola.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/mas_vale_sola_s1.json",
     "seasons": [
       {
@@ -21169,7 +21169,7 @@
     "episodesCount": 16,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/mas_vale_sola.png"
+    "localPoster": "/posters/mas_vale_sola.webp"
   },
   {
     "id": "ninel_conde_sin_filtro",
@@ -21177,7 +21177,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/ninel_conde_sin_filtro.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/ninel_conde_sin_filtro.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/ninel_conde_sin_filtro_s1.json",
     "seasons": [
       {
@@ -21192,7 +21192,7 @@
     "episodesCount": 4,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/ninel_conde_sin_filtro.jpg"
+    "localPoster": "/posters/ninel_conde_sin_filtro.webp"
   },
   {
     "id": "no_aptos_para_el_trabajo",
@@ -21200,7 +21200,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/no_aptos_para_el_trabajo.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/no_aptos_para_el_trabajo.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/no_aptos_para_el_trabajo_s1.json",
     "seasons": [
       {
@@ -21215,7 +21215,7 @@
     "episodesCount": 9,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/no_aptos_para_el_trabajo.jpg"
+    "localPoster": "/posters/no_aptos_para_el_trabajo.webp"
   },
   {
     "id": "p_t_s_redes_sociales",
@@ -21223,7 +21223,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/p_t_s_redes_sociales.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/p_t_s_redes_sociales.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/p_t_s_redes_sociales_s1.json",
     "seasons": [
       {
@@ -21238,7 +21238,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/p_t_s_redes_sociales.jpg"
+    "localPoster": "/posters/p_t_s_redes_sociales.webp"
   },
   {
     "id": "pacto_de_sangre",
@@ -21246,7 +21246,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/pacto_de_sangre.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/pacto_de_sangre.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/pacto_de_sangre_s1.json",
     "seasons": [
       {
@@ -21261,7 +21261,7 @@
     "episodesCount": 10,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/pacto_de_sangre.jpg"
+    "localPoster": "/posters/pacto_de_sangre.webp"
   },
   {
     "id": "padre_no_hay_mas_que_uno_la_serie",
@@ -21269,7 +21269,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/padre_no_hay_mas_que_uno_la_serie.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/padre_no_hay_mas_que_uno_la_serie.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/padre_no_hay_mas_que_uno_la_serie_s1.json",
     "seasons": [
       {
@@ -21284,7 +21284,7 @@
     "episodesCount": 12,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/padre_no_hay_mas_que_uno_la_serie.jpg"
+    "localPoster": "/posters/padre_no_hay_mas_que_uno_la_serie.webp"
   },
   {
     "id": "pecados_inconfesables",
@@ -21292,7 +21292,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/pecados_inconfesables.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/pecados_inconfesables.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/pecados_inconfesables_s1.json",
     "seasons": [
       {
@@ -21307,7 +21307,7 @@
     "episodesCount": 18,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/pecados_inconfesables.jpg"
+    "localPoster": "/posters/pecados_inconfesables.webp"
   },
   {
     "id": "polen",
@@ -21315,7 +21315,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/polen.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/polen.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/polen_s1.json",
     "seasons": [
       {
@@ -21330,7 +21330,7 @@
     "episodesCount": 10,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/polen.jpg"
+    "localPoster": "/posters/polen.webp"
   },
   {
     "id": "ritmo_salvaje",
@@ -21338,7 +21338,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/ritmo_salvaje.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/ritmo_salvaje.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/ritmo_salvaje_s1.json",
     "seasons": [
       {
@@ -21353,7 +21353,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/ritmo_salvaje.jpg"
+    "localPoster": "/posters/ritmo_salvaje.webp"
   },
   {
     "id": "rojo_carmesi",
@@ -21361,7 +21361,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/rojo_carmesi.png",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/rojo_carmesi.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/rojo_carmesi_s1.json",
     "seasons": [
       {
@@ -21376,7 +21376,7 @@
     "episodesCount": 80,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/rojo_carmesi.png"
+    "localPoster": "/posters/rojo_carmesi.webp"
   },
   {
     "id": "s_o_s_me_estoy_enamorando",
@@ -21384,7 +21384,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/s_o_s_me_estoy_enamorando.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/s_o_s_me_estoy_enamorando.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/s_o_s_me_estoy_enamorando_s1.json",
     "seasons": [
       {
@@ -21399,7 +21399,7 @@
     "episodesCount": 96,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/s_o_s_me_estoy_enamorando.jpg"
+    "localPoster": "/posters/s_o_s_me_estoy_enamorando.webp"
   },
   {
     "id": "se_llamaba_pedro_infante",
@@ -21407,7 +21407,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/se_llamaba_pedro_infante.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/se_llamaba_pedro_infante.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/se_llamaba_pedro_infante_s1.json",
     "seasons": [
       {
@@ -21422,7 +21422,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/se_llamaba_pedro_infante.jpg"
+    "localPoster": "/posters/se_llamaba_pedro_infante.webp"
   },
   {
     "id": "serpientes_y_escaleras",
@@ -21430,7 +21430,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/serpientes_y_escaleras.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/serpientes_y_escaleras.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/serpientes_y_escaleras_s1.json",
     "seasons": [
       {
@@ -21445,7 +21445,7 @@
     "episodesCount": 8,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/serpientes_y_escaleras.jpg"
+    "localPoster": "/posters/serpientes_y_escaleras.webp"
   },
   {
     "id": "simplemente_alicia",
@@ -21453,7 +21453,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/simplemente_alicia.jpeg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/simplemente_alicia.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/simplemente_alicia_s1.json",
     "seasons": [
       {
@@ -21468,7 +21468,7 @@
     "episodesCount": 19,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/simplemente_alicia.jpeg"
+    "localPoster": "/posters/simplemente_alicia.webp"
   },
   {
     "id": "te_la_dedico",
@@ -21476,7 +21476,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/te_la_dedico.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/te_la_dedico.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/te_la_dedico_s1.json",
     "seasons": [
       {
@@ -21491,7 +21491,7 @@
     "episodesCount": 55,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/te_la_dedico.jpg"
+    "localPoster": "/posters/te_la_dedico.webp"
   },
   {
     "id": "tres_veces_ana",
@@ -21499,7 +21499,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/tres_veces_ana.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/tres_veces_ana.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/tres_veces_ana_s1.json",
     "seasons": [
       {
@@ -21514,7 +21514,7 @@
     "episodesCount": 70,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/tres_veces_ana.jpg"
+    "localPoster": "/posters/tres_veces_ana.webp"
   },
   {
     "id": "un_dia_para_vivir",
@@ -21522,7 +21522,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/un_dia_para_vivir.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/un_dia_para_vivir.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/un_dia_para_vivir_s1.json",
     "seasons": [
       {
@@ -21537,7 +21537,7 @@
     "episodesCount": 55,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/un_dia_para_vivir.jpg"
+    "localPoster": "/posters/un_dia_para_vivir.webp"
   },
   {
     "id": "una_familia_complicada",
@@ -21545,7 +21545,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/una_familia_complicada.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/una_familia_complicada.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/una_familia_complicada_s1.json",
     "seasons": [
       {
@@ -21560,7 +21560,7 @@
     "episodesCount": 20,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/una_familia_complicada.jpg"
+    "localPoster": "/posters/una_familia_complicada.webp"
   },
   {
     "id": "vencer_al_miedo",
@@ -21568,7 +21568,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/vencer_al_miedo.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/vencer_al_miedo.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/vencer_al_miedo_s1.json",
     "seasons": [
       {
@@ -21583,7 +21583,7 @@
     "episodesCount": 46,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/vencer_al_miedo.jpg"
+    "localPoster": "/posters/vencer_al_miedo.webp"
   },
   {
     "id": "vivir_de_amor",
@@ -21591,7 +21591,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/vivir_de_amor.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/vivir_de_amor.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/vivir_de_amor_s1.json",
     "seasons": [
       {
@@ -21606,7 +21606,7 @@
     "episodesCount": 130,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/vivir_de_amor.jpg"
+    "localPoster": "/posters/vivir_de_amor.webp"
   },
   {
     "id": "volver_a_caer",
@@ -21614,7 +21614,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/volver_a_caer.png",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/volver_a_caer.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/volver_a_caer_s1.json",
     "seasons": [
       {
@@ -21629,7 +21629,7 @@
     "episodesCount": 6,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/volver_a_caer.png"
+    "localPoster": "/posters/volver_a_caer.webp"
   },
   {
     "id": "y_llegaron_de_noche",
@@ -21637,7 +21637,7 @@
     "category": "Recién agregadas",
     "ribbon": "",
     "defaultSeason": 1,
-    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/y_llegaron_de_noche.jpg",
+    "posterUrl": "https://cdn.jsdelivr.net/gh/SeriesLatino22/test@main/posters/2/y_llegaron_de_noche.webp",
     "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/y_llegaron_de_noche_s1.json",
     "seasons": [
       {
@@ -21652,6 +21652,6 @@
     "episodesCount": 7,
     "isPremium": false,
     "hasAd": true,
-    "localPoster": "/posters/y_llegaron_de_noche.jpg"
+    "localPoster": "/posters/y_llegaron_de_noche.webp"
   }
 ]
