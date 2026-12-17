@@ -113,6 +113,26 @@
     "localPoster": "/posters/1794931296734_sin_senos_si_hay_paraiso_t1.webp"
   },
   {
+    "id": "novela-1797527411519",
+    "title": "Cruzando destinos: Marruecos en el corazón",
+    "category": "Recién agregadas",
+    "ribbon": "GRAN ESTRENO",
+    "defaultSeason": 1,
+    "posterUrl": "https://jsonoline-2ao.pages.dev/cdn/posters/1/1797527401487_cruzando_destinos_marruecos_en_el_corazon.webp",
+    "targetUrl": "kk",
+    "seasons": [
+      {
+        "seasonNumber": 1,
+        "name": "Temporada 1",
+        "jsonUrl": "kk",
+        "hasAdOverride": false
+      }
+    ],
+    "isPremium": false,
+    "hasAd": true,
+    "localPoster": "/posters/1797527401487_cruzando_destinos_marruecos_en_el_corazon.webp"
+  },
+  {
     "id": "betty_la_fea_fans",
     "title": "Betty la fea - Fans",
     "category": "Colombianas",
@@ -167,26 +187,6 @@
     "isPremium": false,
     "hasAd": false,
     "localPoster": "/posters/betty.webp"
-  },
-  {
-    "id": "novela-1797527411519",
-    "title": "Cruzando destinos: Marruecos en el corazón",
-    "category": "Recién agregadas",
-    "ribbon": "GRAN ESTRENO",
-    "defaultSeason": 1,
-    "posterUrl": "https://jsonoline-2ao.pages.dev/cdn/posters/1/1797527401487_cruzando_destinos_marruecos_en_el_corazon.webp",
-    "targetUrl": "kk",
-    "seasons": [
-      {
-        "seasonNumber": 1,
-        "name": "Temporada 1",
-        "jsonUrl": "kk",
-        "hasAdOverride": false
-      }
-    ],
-    "isPremium": false,
-    "hasAd": true,
-    "localPoster": "/posters/1797527401487_cruzando_destinos_marruecos_en_el_corazon.webp"
   },
   {
     "id": "novela-1796252901457",
