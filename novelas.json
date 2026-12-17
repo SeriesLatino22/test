@@ -254,26 +254,6 @@
     "localPoster": "/posters/1791592907527_infi.webp"
   },
   {
-    "id": "novela-1790993700619",
-    "title": "Cuando fui bonita",
-    "category": "Mexicanas",
-    "ribbon": "FINALIZADO",
-    "defaultSeason": 1,
-    "posterUrl": "https://jsonoline-2ao.pages.dev/cdn/posters/1/1790993654276_images.webp",
-    "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1790993700619_s1.json?v=hls2",
-    "seasons": [
-      {
-        "seasonNumber": 1,
-        "name": "Temporada 1",
-        "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1790993700619_s1.json?v=hls2",
-        "hasAdOverride": false
-      }
-    ],
-    "isPremium": false,
-    "hasAd": true,
-    "localPoster": "/posters/1790993654276_images.webp"
-  },
-  {
     "id": "novela-1789770803141",
     "title": "Sabor a ti",
     "category": "Mexicanas",
@@ -293,6 +273,26 @@
     "isPremium": false,
     "hasAd": false,
     "localPoster": "/posters/1789770765036_sabor_a_ti_2026.webp"
+  },
+  {
+    "id": "novela-1790993700619",
+    "title": "Cuando fui bonita",
+    "category": "Mexicanas",
+    "ribbon": "FINALIZADO",
+    "defaultSeason": 1,
+    "posterUrl": "https://jsonoline-2ao.pages.dev/cdn/posters/1/1790993654276_images.webp",
+    "targetUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1790993700619_s1.json?v=hls2",
+    "seasons": [
+      {
+        "seasonNumber": 1,
+        "name": "Temporada 1",
+        "jsonUrl": "https://jsonoline-2ao.pages.dev/cdn/chapters/2/novela_1790993700619_s1.json?v=hls2",
+        "hasAdOverride": false
+      }
+    ],
+    "isPremium": false,
+    "hasAd": true,
+    "localPoster": "/posters/1790993654276_images.webp"
   },
   {
     "id": "lejos_de_ti_t2",
